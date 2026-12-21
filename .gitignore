@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Private information
+.env
+secrets.py
+
+# External reference projects
+/Bertram_Robot_Arm-master/
