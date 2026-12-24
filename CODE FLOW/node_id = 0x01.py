@@ -31,7 +31,8 @@ reply_id, extended, remote, reply_payload = RobotNetwork.recv(timeout = 200)
 print("Reply ID:", hex(reply_id))
 print("Reply Payload:", reply_payload.hex())
 print("Reply Payload Length:", len(reply_payload))
-print("Reply Remote:", remote.hex())
+print("Reply Extended:", extended)
+print("Reply Remote:", remote)
 
 #if transmission failed, print the status
 #print(RobotNetwork.info())
